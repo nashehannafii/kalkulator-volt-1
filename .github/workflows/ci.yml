@@ -16,3 +16,6 @@ jobs:
       
       - name: Install dependencies bun
         run: bun install
+
+      - name: Jalankan testing menggunakan bun
+        run: bun test
