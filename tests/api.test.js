@@ -22,7 +22,7 @@ describe("Integration Test - API Endpoints", () => {
         tariffKey: "R1_1300",
         ppjPercent: 3,
         appliances: [
-          { name: "PC Gaming", watt: 451, hoursPerDay: 4, qty: 1, daysPerMonth: 30 },
+          { name: "PC Gaming", watt: 450, hoursPerDay: 4, qty: 1, daysPerMonth: 30 },
         ],
       }),
     });
