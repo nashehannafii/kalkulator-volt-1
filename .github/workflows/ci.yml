@@ -3,7 +3,7 @@ on:
   push:
     branches: [ master ]
 jobs:
-  build:
+  coba:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout code
